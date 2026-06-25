@@ -1,0 +1,1325 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Compétences – Portfolio BUT R&T Cyber</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="script.js"></script>
+</head>
+<body>
+
+<nav>
+  <h1>BUT R&T – Parcours Cyber</h1>
+  <ul>
+    <li><a href="index.html">Accueil</a></li>
+    <li><a href="competences.html">Compétences</a></li>
+    <li><a href="sae.html">SAE</a></li>
+    <li><a href="correspondance.html">Correspondance</a></li>
+  </ul>
+</nav>
+
+<section class="hero">
+  <h2>Compétences &amp; Apprentissages Critiques</h2>
+  <p>Analyse réflexive par AC – cliquez sur un AC pour développer</p>
+</section>
+
+<div class="container">
+
+<!-- ==================== ADMINISTRER ==================== -->
+<div class="card">
+  <h2>🛠 Administrer</h2>
+  <p style="color:#556; font-size:14px; margin-top:6px;">
+    Concevoir, déployer et maintenir une infrastructure réseau d'entreprise.
+  </p>
+
+  <div class="niveau-section">
+    <div class="niveau-badge but1">BUT 1 – Niveau descriptif / explicatif</div>
+
+    <div class="ac-item">
+      <div class="ac-header" onclick="toggleAC(this)">
+        <span class="ac-code">AC11.01</span>
+        <span class="ac-title">Identifier les composants d'un réseau</span>
+        <span class="ac-toggle">+</span>
+      </div>
+      <div class="ac-content">
+        <div class="reflexion-grid">
+          <div class="reflexion-item">
+            <h4>Ce que j'ai fait</h4>
+            <p>Lors de la SAE1.02, j'ai identifié et schématisé les composants d'un réseau LAN : switch, routeur, PC, câbles RJ45. J'ai réalisé un inventaire complet du matériel disponible en salle de TP.</p>
+          </div>
+          <div class="reflexion-item">
+            <h4>Pourquoi je l'ai fait</h4>
+            <p>Pour poser les bases de la compréhension réseau avant de configurer les équipements. Sans identification correcte des rôles, la configuration est impossible.</p>
+          </div>
+          <div class="reflexion-item">
+            <h4>Comment je l'ai fait</h4>
+            <p>En utilisant Packet Tracer pour simuler la topologie, en m'appuyant sur le cours R1.01 et les fiches constructeur Cisco. J'ai aussi réalisé un schéma logique et physique du réseau.</p>
+          </div>
+          <div class="reflexion-item">
+            <h4>Mes difficultés</h4>
+            <p>Distinguer le rôle d'un switch L2 et d'un switch L3 au départ. J'ai dû relire le cours et faire des tests pour comprendre la différence en pratique.</p>
+          </div>
+          <div class="reflexion-item">
+            <h4>Ce que j'en ai appris</h4>
+            <p>Chaque composant a un rôle précis dans le modèle OSI. Bien identifier la couche de fonctionnement d'un équipement détermine comment on le configure et comment on analyse les problèmes.</p>
+          </div>
+          <div class="reflexion-item">
+            <h4>Ce que je ferais autrement</h4>
+            <p>Je créerais d'emblée un tableau d'inventaire structuré (type, modèle, couche OSI, interfaces) pour gagner du temps lors de la configuration et de la documentation.</p>
+          </div>
+        </div>
+        <div class="traces-section">
+          <h4>Traces pertinentes</h4>
+          <span class="trace-tag">📄 Schéma topologie SAE1.02</span>
+          <span class="trace-tag">🖥 Capture Packet Tracer</span>
+          <span class="trace-tag">📋 Tableau d'inventaire matériel</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="ac-item">
+      <div class="ac-header" onclick="toggleAC(this)">
+        <span class="ac-code">AC11.02</span>
+        <span class="ac-title">Configurer les fonctions de base d'un équipement réseau</span>
+        <span class="ac-toggle">+</span>
+      </div>
+      <div class="ac-content">
+        <div class="reflexion-grid">
+          <div class="reflexion-item">
+            <h4>Ce que j'ai fait</h4>
+            <p>Configuration d'un switch Cisco 2960 en CLI (SAE1.02) : hostname, mots de passe enable et console, bannière d'avertissement, désactivation des ports inutilisés.</p>
+          </div>
+          <div class="reflexion-item">
+            <h4>Pourquoi je l'ai fait</h4>
+            <p>Sécuriser l'équipement dès son installation. Une configuration par défaut laisse des accès ouverts et aucun moyen d'identifier l'équipement à distance.</p>
+          </div>
+          <div class="reflexion-item">
+            <h4>Comment je l'ai fait</h4>
+            <p>CLI IOS sous Packet Tracer, cours R1.02. Vérification avec <code>show running-config</code> et <code>show interfaces status</code>.</p>
+          </div>
+          <div class="reflexion-item">
+            <h4>Mes difficultés</h4>
+            <p>Naviguer entre les modes IOS (user → privileged → config → interface). J'oubliais régulièrement le <code>exit</code> avant de changer de contexte.</p>
+          </div>
+          <div class="reflexion-item">
+            <h4>Ce que j'en ai appris</h4>
+            <p>La configuration initiale sécurisée (bannière légale, enable secret, SSH exclusif, ports admin désactivés) est indispensable avant tout déploiement.</p>
+          </div>
+          <div class="reflexion-item">
+            <h4>Ce que je ferais autrement</h4>
+            <p>Créer un template de configuration de base réutilisable pour chaque nouvel équipement afin de garantir la cohérence et de ne rien oublier.</p>
+          </div>
+        </div>
+        <div class="traces-section">
+          <h4>Traces pertinentes</h4>
+          <span class="trace-tag">⚙️ Extrait running-config (section passwords/hostname)</span>
+          <span class="trace-tag">🔒 Commandes désactivation ports inutilisés</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="ac-item">
+      <div class="ac-header" onclick="toggleAC(this)">
+        <span class="ac-code">AC11.03</span>
+        <span class="ac-title">Déployer un réseau local simple</span>
+        <span class="ac-toggle">+</span>
+      </div>
+      <div class="ac-content">
+        <div class="reflexion-grid">
+          <div class="reflexion-item"><h4>Ce que j'ai fait</h4><p>Déploiement d'un LAN sous Packet Tracer (SAE1.02) : 2 switches, 1 routeur, 6 postes. Câblage logique et physique, configuration des interfaces et test de connectivité.</p></div>
+          <div class="reflexion-item"><h4>Pourquoi je l'ai fait</h4><p>Mettre en pratique le cours sur les topologies en situation quasi-réelle, avant de passer à du matériel physique en TP.</p></div>
+          <div class="reflexion-item"><h4>Comment je l'ai fait</h4><p>Packet Tracer, en suivant un schéma physique dessiné au préalable. Vérification avec ping entre toutes les paires de machines.</p></div>
+          <div class="reflexion-item"><h4>Mes difficultés</h4><p>Des ports inter-switches ne passaient pas en trunk, bloquant les VLANs. L'ordre des commandes trunk était incorrect et le message d'erreur peu explicite.</p></div>
+          <div class="reflexion-item"><h4>Ce que j'en ai appris</h4><p>Définir le schéma et le plan d'adressage avant de configurer évite des allers-retours. Les ports trunk doivent être explicitement configurés des deux côtés.</p></div>
+          <div class="reflexion-item"><h4>Ce que je ferais autrement</h4><p>Valider le schéma physique et logique avec un camarade avant de commencer pour détecter les erreurs de conception en amont.</p></div>
+        </div>
+        <div class="traces-section">
+          <h4>Traces pertinentes</h4>
+          <span class="trace-tag">📐 Schéma physique et logique Packet Tracer</span>
+          <span class="trace-tag">✅ Matrice ping tous hôtes</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="ac-item">
+      <div class="ac-header" onclick="toggleAC(this)">
+        <span class="ac-code">AC11.04</span>
+        <span class="ac-title">Mettre en œuvre un adressage IP</span>
+        <span class="ac-toggle">+</span>
+      </div>
+      <div class="ac-content">
+        <div class="reflexion-grid">
+          <div class="reflexion-item"><h4>Ce que j'ai fait</h4><p>Conception et application d'un plan d'adressage IPv4 avec VLSM pour 4 sous-réseaux de tailles différentes (SAE1.02). Calcul des masques, plages et adresses de broadcast.</p></div>
+          <div class="reflexion-item"><h4>Pourquoi je l'ai fait</h4><p>Optimiser l'espace d'adressage d'une PME fictive et comprendre la logique binaire derrière le découpage en sous-réseaux.</p></div>
+          <div class="reflexion-item"><h4>Comment je l'ai fait</h4><p>Calcul manuel en binaire, puis vérification avec <code>ipcalc</code>, tableau Excel du plan d'adressage, configuration statique sur les interfaces routeur.</p></div>
+          <div class="reflexion-item"><h4>Mes difficultés</h4><p>La règle VLSM (commencer par les plus grands sous-réseaux) était contre-intuitive. J'ai dû refaire plusieurs fois le découpage avant de comprendre la logique.</p></div>
+          <div class="reflexion-item"><h4>Ce que j'en ai appris</h4><p>La maîtrise du binaire est indispensable pour comprendre les masques. VLSM est plus efficace mais demande une rigueur dans l'ordre du découpage.</p></div>
+          <div class="reflexion-item"><h4>Ce que je ferais autrement</h4><p>Utiliser un subnet calculator visuel pour valider le plan avant configuration, pour éviter les chevauchements de plages d'adresses.</p></div>
+        </div>
+        <div class="traces-section">
+          <h4>Traces pertinentes</h4>
+          <span class="trace-tag">📋 Tableau plan d'adressage VLSM</span>
+          <span class="trace-tag">🔢 Calcul binaire masques (extrait)</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="ac-item">
+      <div class="ac-header" onclick="toggleAC(this)">
+        <span class="ac-code">AC11.05</span>
+        <span class="ac-title">Tester et valider une configuration</span>
+        <span class="ac-toggle">+</span>
+      </div>
+      <div class="ac-content">
+        <div class="reflexion-grid">
+          <div class="reflexion-item"><h4>Ce que j'ai fait</h4><p>Tests de connectivité complets après la SAE1.02 : ping inter-hôtes, traceroute, vérification des tables ARP et MAC, tests de non-communication entre VLANs.</p></div>
+          <div class="reflexion-item"><h4>Pourquoi je l'ai fait</h4><p>S'assurer que la configuration répond au cahier des charges avant de livrer. Tester systématiquement est une bonne pratique professionnelle.</p></div>
+          <div class="reflexion-item"><h4>Comment je l'ai fait</h4><p>Commandes ping, traceroute, <code>show ip arp</code>, <code>show mac-address-table</code>, Wireshark pour capturer et analyser le trafic côté switch.</p></div>
+          <div class="reflexion-item"><h4>Mes difficultés</h4><p>Un ping passait dans un sens mais pas dans l'autre. L'analyse de la table de routage a révélé une route retour manquante sur le routeur.</p></div>
+          <div class="reflexion-item"><h4>Ce que j'en ai appris</h4><p>Il faut toujours tester dans les deux sens. Vérifier les tables de routage et ARP en parallèle accélère considérablement le diagnostic.</p></div>
+          <div class="reflexion-item"><h4>Ce que je ferais autrement</h4><p>Créer un plan de test formel avec des critères de succès précis par cas de test, avant même de commencer la configuration.</p></div>
+        </div>
+        <div class="traces-section">
+          <h4>Traces pertinentes</h4>
+          <span class="trace-tag">🔍 Capture Wireshark ICMP aller/retour</span>
+          <span class="trace-tag">✅ Matrice ping inter-hôtes</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="niveau-section">
+    <div class="niveau-badge but2">BUT 2 – Niveau analytique / réflexif</div>
+
+    <div class="ac-item">
+      <div class="ac-header" onclick="toggleAC(this)">
+        <span class="ac-code">AC21.01</span>
+        <span class="ac-title">Administrer une infrastructure réseau d'entreprise</span>
+        <span class="ac-toggle">+</span>
+      </div>
+      <div class="ac-content">
+        <div class="reflexion-grid">
+          <div class="reflexion-item">
+            <h4>Ce que j'ai fait</h4>
+            <p>Dans la SAE2.01, j'ai conçu et déployé une infrastructure réseau complète pour une PME fictive sous GNS3 : routage inter-VLAN, DHCP, DNS, et segmentation par service.</p>
+          </div>
+          <div class="reflexion-item">
+            <h4>Pourquoi je l'ai fait</h4>
+            <p>Pour répondre à un cahier des charges imposant isolation des services, haute disponibilité et sécurité de base. Ce contexte simulait une vraie demande client.</p>
+          </div>
+          <div class="reflexion-item">
+            <h4>Comment je l'ai fait</h4>
+            <p>Avec GNS3, des images IOS Cisco, Wireshark pour le débogage, et une documentation technique rédigée en Markdown. J'ai suivi une méthodologie top-down (besoins → topologie → configuration).</p>
+          </div>
+          <div class="reflexion-item">
+            <h4>Mes difficultés</h4>
+            <p>La configuration router-on-a-stick a généré des boucles de routage difficiles à diagnostiquer. J'aurais dû vérifier les tables de routage et les ACL dès le départ plutôt qu'en fin de projet.</p>
+          </div>
+          <div class="reflexion-item">
+            <h4>Ce que j'en ai appris</h4>
+            <p>L'importance de la segmentation réseau par fonction (VLAN administration, VLAN utilisateurs, VLAN serveurs) et son impact direct sur la sécurité. Wireshark est indispensable pour déboguer des problèmes de routage.</p>
+          </div>
+          <div class="reflexion-item">
+            <h4>Ce que je ferais autrement</h4>
+            <p>Définir une convention de nommage et un plan d'adressage complet avant toute configuration. Tester chaque couche de façon incrémentale (L2 → L3 → services applicatifs) plutôt que tout d'un coup.</p>
+          </div>
+        </div>
+        <div class="traces-section">
+          <h4>Traces pertinentes</h4>
+          <span class="trace-tag">📐 Schéma topologie GNS3</span>
+          <span class="trace-tag">⚙️ Extrait config router-on-a-stick</span>
+          <span class="trace-tag">📋 Plan d'adressage VLAN</span>
+          <span class="trace-tag">🔍 Capture Wireshark inter-VLAN</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="ac-item">
+      <div class="ac-header" onclick="toggleAC(this)">
+        <span class="ac-code">AC21.02</span>
+        <span class="ac-title">Mettre en place des services réseau</span>
+        <span class="ac-toggle">+</span>
+      </div>
+      <div class="ac-content">
+        <div class="reflexion-grid">
+          <div class="reflexion-item"><h4>Ce que j'ai fait</h4><p>Installation et configuration d'un DHCP et d'un DNS BIND9 sous Debian lors de la SAE2.01. Mise en place des zones directe et inverse, baux DHCP par VLAN.</p></div>
+          <div class="reflexion-item"><h4>Pourquoi je l'ai fait</h4><p>Fournir les services réseau essentiels de l'infrastructure PME : attribution automatique d'adresses et résolution de noms interne.</p></div>
+          <div class="reflexion-item"><h4>Comment je l'ai fait</h4><p>Packages <code>isc-dhcp-server</code> et <code>bind9</code> sur Debian 11, fichiers de configuration <code>/etc/dhcp/dhcpd.conf</code> et <code>/etc/bind/</code>. Tests avec <code>dig</code> et <code>nslookup</code>.</p></div>
+          <div class="reflexion-item"><h4>Mes difficultés</h4><p>Un point-virgule manquant dans la zone DNS bloquait silencieusement le service. Les messages d'erreur de BIND étaient difficiles à interpréter sans expérience.</p></div>
+          <div class="reflexion-item"><h4>Ce que j'en ai appris</h4><p>Toujours vérifier la syntaxe avant de relancer un service (<code>named-checkconf</code>, <code>named-checkzone</code>). Le DNS inverse est souvent oublié mais essentiel pour certains services.</p></div>
+          <div class="reflexion-item"><h4>Ce que je ferais autrement</h4><p>Valider systématiquement avec les outils de vérification intégrés avant tout rechargement, et tester depuis un vrai client DHCP dès la mise en place.</p></div>
+        </div>
+        <div class="traces-section">
+          <h4>Traces pertinentes</h4>
+          <span class="trace-tag">⚙️ Extrait dhcpd.conf (plages par VLAN)</span>
+          <span class="trace-tag">🌐 Extrait zone DNS directe</span>
+          <span class="trace-tag">🔎 Résultat dig/nslookup</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="ac-item">
+      <div class="ac-header" onclick="toggleAC(this)">
+        <span class="ac-code">AC21.03</span>
+        <span class="ac-title">Superviser une infrastructure</span>
+        <span class="ac-toggle">+</span>
+      </div>
+      <div class="ac-content">
+        <div class="reflexion-grid">
+          <div class="reflexion-item"><h4>Ce que j'ai fait</h4><p>Déploiement de Zabbix pour superviser 5 équipements réseau (switches, routeur, serveurs) lors de la SAE2.04. Configuration des agents, SNMP et tableaux de bord.</p></div>
+          <div class="reflexion-item"><h4>Pourquoi je l'ai fait</h4><p>Avoir une visibilité en temps réel sur l'état de l'infrastructure et détecter les pannes rapidement, sans attendre les signalements utilisateurs.</p></div>
+          <div class="reflexion-item"><h4>Comment je l'ai fait</h4><p>Zabbix server sur Debian, agents Zabbix sur les hôtes Windows/Linux, SNMP v3 pour les équipements réseau, tableaux de bord personnalisés par catégorie.</p></div>
+          <div class="reflexion-item"><h4>Mes difficultés</h4><p>Configurer SNMP v3 avec authentification était complexe. Le premier dashboard était illisible : trop de métriques affichées sans priorisation.</p></div>
+          <div class="reflexion-item"><h4>Ce que j'en ai appris</h4><p>La supervision n'est utile que si les alertes sont pertinentes (éviter l'alert fatigue). Un dashboard doit être conçu pour l'opérateur qui le lit, pas pour tout montrer.</p></div>
+          <div class="reflexion-item"><h4>Ce que je ferais autrement</h4><p>Définir les seuils d'alerte et les vues par rôle (réseau, serveur, sécurité) dès le départ, avec l'équipe, plutôt que de les ajuster après déploiement.</p></div>
+        </div>
+        <div class="traces-section">
+          <h4>Traces pertinentes</h4>
+          <span class="trace-tag">📊 Capture dashboard Zabbix</span>
+          <span class="trace-tag">⚙️ Extrait config SNMP v3</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="ac-item">
+      <div class="ac-header" onclick="toggleAC(this)">
+        <span class="ac-code">AC21.04</span>
+        <span class="ac-title">Gérer les utilisateurs</span>
+        <span class="ac-toggle">+</span>
+      </div>
+      <div class="ac-content">
+        <div class="reflexion-grid">
+          <div class="reflexion-item"><h4>Ce que j'ai fait</h4><p>Création et gestion de comptes utilisateurs sous Active Directory (Windows Server 2019) et OpenLDAP Linux lors de la SAE2.03. Configuration des GPO et des politiques de mot de passe.</p></div>
+          <div class="reflexion-item"><h4>Pourquoi je l'ai fait</h4><p>Centraliser l'authentification et appliquer des politiques de sécurité uniformes (complexité des mots de passe, restrictions horaires, quotas).</p></div>
+          <div class="reflexion-item"><h4>Comment je l'ai fait</h4><p>Console ADUC pour AD, commandes <code>ldapadd</code>/<code>ldapmodify</code> pour OpenLDAP, GPO via Group Policy Management Console, tests de connexion client Windows et Linux.</p></div>
+          <div class="reflexion-item"><h4>Mes difficultés</h4><p>Intégrer des clients Linux au domaine AD via Kerberos et sssd a nécessité beaucoup de débogage des fichiers de configuration (<code>sssd.conf</code>, <code>krb5.conf</code>).</p></div>
+          <div class="reflexion-item"><h4>Ce que j'en ai appris</h4><p>La gestion centralisée des identités est complexe mais indispensable à l'échelle d'une entreprise. LDAP est la base de nombreux systèmes d'authentification (VPN, Wi-Fi, applications).</p></div>
+          <div class="reflexion-item"><h4>Ce que je ferais autrement</h4><p>Partir d'un guide d'intégration Linux/AD éprouvé (Red Hat ou Ubuntu) plutôt que de tout configurer from scratch, et tester l'authentification depuis chaque type de client.</p></div>
+        </div>
+        <div class="traces-section">
+          <h4>Traces pertinentes</h4>
+          <span class="trace-tag">🗂 Structure OU Active Directory</span>
+          <span class="trace-tag">⚙️ Extrait GPO politique mdp</span>
+          <span class="trace-tag">🐧 Extrait sssd.conf intégration Linux/AD</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="ac-item">
+      <div class="ac-header" onclick="toggleAC(this)">
+        <span class="ac-code">AC21.05</span>
+        <span class="ac-title">Maintenir en condition opérationnelle</span>
+        <span class="ac-toggle">+</span>
+      </div>
+      <div class="ac-content">
+        <div class="reflexion-grid">
+          <div class="reflexion-item"><h4>Ce que j'ai fait</h4><p>Mise en place d'une procédure de sauvegarde (rsync + cron) et de restauration pour un serveur Linux lors de la SAE2.03. Test de restauration sur VM vierge pour valider le processus.</p></div>
+          <div class="reflexion-item"><h4>Pourquoi je l'ai fait</h4><p>Garantir la continuité de service et la reprise après incident, exigence explicite du cahier des charges de la SAE.</p></div>
+          <div class="reflexion-item"><h4>Comment je l'ai fait</h4><p>Scripts bash avec rsync vers un NAS local, cron pour l'automatisation nocturne, restauration testée sur une VM Debian vierge en vérifiant chaque service.</p></div>
+          <div class="reflexion-item"><h4>Mes difficultés</h4><p>Le test de restauration a révélé que des fichiers de configuration critiques n'étaient pas inclus dans la sauvegarde (notamment <code>/etc</code> et les crontabs).</p></div>
+          <div class="reflexion-item"><h4>Ce que j'en ai appris</h4><p>Un backup non testé n'est pas un backup. Il faut documenter et tester la procédure de restauration, pas seulement vérifier que la sauvegarde s'exécute sans erreur.</p></div>
+          <div class="reflexion-item"><h4>Ce que je ferais autrement</h4><p>Inclure <code>/etc</code>, les crontabs et les fichiers de service dans la liste de sauvegarde dès le début, et automatiser un test de restauration mensuel.</p></div>
+        </div>
+        <div class="traces-section">
+          <h4>Traces pertinentes</h4>
+          <span class="trace-tag">📜 Script rsync de sauvegarde</span>
+          <span class="trace-tag">🔄 Procédure de restauration documentée</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== CONNECTER ==================== -->
+<div class="card">
+  <h2>🔌 Connecter</h2>
+  <p style="color:#556; font-size:14px; margin-top:6px;">
+    Déployer et optimiser les infrastructures d'accès filaires et sans fil.
+  </p>
+
+  <div class="niveau-section">
+    <div class="niveau-badge but1">BUT 1 – Niveau descriptif / explicatif</div>
+
+    <div class="ac-item">
+      <div class="ac-header" onclick="toggleAC(this)">
+        <span class="ac-code">AC12.01</span>
+        <span class="ac-title">Comprendre les supports de transmission</span>
+        <span class="ac-toggle">+</span>
+      </div>
+      <div class="ac-content">
+        <div class="reflexion-grid">
+          <div class="reflexion-item">
+            <h4>Ce que j'ai fait</h4>
+            <p>Dans la SAE1.03, j'ai étudié et comparé trois supports : paire torsadée (Cat6), fibre optique monomode et signal hertzien. J'ai réalisé des mesures d'atténuation avec un oscilloscope et un réflectomètre.</p>
+          </div>
+          <div class="reflexion-item">
+            <h4>Pourquoi je l'ai fait</h4>
+            <p>Pour comprendre comment le choix du support impact les performances réseau (débit, distance, atténuation) selon le contexte d'utilisation (LAN, backbone, accès sans fil).</p>
+          </div>
+          <div class="reflexion-item">
+            <h4>Comment je l'ai fait</h4>
+            <p>En TP avec un oscilloscope numérique, un réflectomètre et des câbles de longueurs variables. J'ai utilisé les formules du cours R1.03 et comparé mes mesures aux spécifications constructeurs.</p>
+          </div>
+          <div class="reflexion-item">
+            <h4>Mes difficultés</h4>
+            <p>La manipulation du réflectomètre était complexe au début. J'ai aussi eu du mal à interpréter les graphes d'atténuation en fonction de la fréquence.</p>
+          </div>
+          <div class="reflexion-item">
+            <h4>Ce que j'en ai appris</h4>
+            <p>Chaque support a ses contraintes physiques propres. La fibre optique est insensible aux perturbations électromagnétiques mais nécessite des connecteurs précis. Le choix du support se fait selon la distance et l'environnement.</p>
+          </div>
+          <div class="reflexion-item">
+            <h4>Ce que je ferais autrement</h4>
+            <p>Je préparerais mieux les mesures en lisant le manuel du réflectomètre avant le TP pour ne pas perdre de temps sur la prise en main de l'appareil.</p>
+          </div>
+        </div>
+        <div class="traces-section">
+          <h4>Traces pertinentes</h4>
+          <span class="trace-tag">📊 Graphe atténuation vs fréquence (Cat6)</span>
+          <span class="trace-tag">📷 Mesure réflectomètre fibre</span>
+          <span class="trace-tag">📋 Tableau comparatif supports</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="ac-item">
+      <div class="ac-header" onclick="toggleAC(this)">
+        <span class="ac-code">AC12.02</span>
+        <span class="ac-title">Installer un réseau filaire</span>
+        <span class="ac-toggle">+</span>
+      </div>
+      <div class="ac-content">
+        <div class="reflexion-grid">
+          <div class="reflexion-item"><h4>Ce que j'ai fait</h4><p>Câblage d'une salle informatique fictive en TP R1.03 : sertissage de prises RJ45, brassage sur patch panel, respect de la norme 568-B, test des câbles au testeur.</p></div>
+          <div class="reflexion-item"><h4>Pourquoi je l'ai fait</h4><p>Comprendre les contraintes physiques du déploiement réseau réel : normes de câblage, distances maximales, organisation en baie et traçabilité.</p></div>
+          <div class="reflexion-item"><h4>Comment je l'ai fait</h4><p>Câbles Cat6, pince à sertir, testeur de câble RJ45, baie de brassage 1U. Vérification de chaque lien avec le testeur avant de brancher sur les équipements actifs.</p></div>
+          <div class="reflexion-item"><h4>Mes difficultés</h4><p>Le sertissage RJ45 : les fils bougent pendant la compression, ce qui a cassé 3 connecteurs avant de trouver la bonne technique de maintien.</p></div>
+          <div class="reflexion-item"><h4>Ce que j'en ai appris</h4><p>Un mauvais câblage physique cause des problèmes difficiles à diagnostiquer logiquement. Le respect des normes (568-B, distance max 90m) n'est pas optionnel en environnement professionnel.</p></div>
+          <div class="reflexion-item"><h4>Ce que je ferais autrement</h4><p>S'entraîner sur des chutes de câble avant le TP, et utiliser des embouts de guidage pour maintenir les fils en ordre pendant le sertissage.</p></div>
+        </div>
+        <div class="traces-section">
+          <h4>Traces pertinentes</h4>
+          <span class="trace-tag">🔌 Photo câblage baie de brassage</span>
+          <span class="trace-tag">✅ Résultats testeur câble (tous liens)</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="ac-item">
+      <div class="ac-header" onclick="toggleAC(this)">
+        <span class="ac-code">AC12.03</span>
+        <span class="ac-title">Mettre en œuvre un réseau sans fil</span>
+        <span class="ac-toggle">+</span>
+      </div>
+      <div class="ac-content">
+        <div class="reflexion-grid">
+          <div class="reflexion-item"><h4>Ce que j'ai fait</h4><p>Configuration d'un point d'accès WiFi avec WPA2-Enterprise (802.1X + RADIUS) en TP R1.03. Mise en place du serveur FreeRADIUS, certificats auto-signés, test depuis clients Windows et Linux.</p></div>
+          <div class="reflexion-item"><h4>Pourquoi je l'ai fait</h4><p>Déployer un réseau sans fil sécurisé conforme aux exigences d'entreprise. Le WPA2-PSK partagé ne permet pas de gérer des utilisateurs individuellement.</p></div>
+          <div class="reflexion-item"><h4>Comment je l'ai fait</h4><p>FreeRADIUS sur Debian, interface web de l'AP, certificats générés avec OpenSSL, test EAP-PEAP depuis un client Windows 10 intégré au domaine.</p></div>
+          <div class="reflexion-item"><h4>Mes difficultés</h4><p>L'authentification EAP-TTLS échouait à cause d'une mauvaise configuration du certificat côté RADIUS (CN incorrect). Le message d'erreur client ne pointait pas clairement vers le problème.</p></div>
+          <div class="reflexion-item"><h4>Ce que j'en ai appris</h4><p>Le WiFi entreprise (802.1X) est très différent du WiFi domestique. La chaîne de confiance des certificats (CA → certificat serveur RADIUS) est critique et doit être valide côté client.</p></div>
+          <div class="reflexion-item"><h4>Ce que je ferais autrement</h4><p>Tester d'abord en EAP-PEAP (plus simple) pour valider la chaîne RADIUS avant de passer à EAP-TTLS, et vérifier le CN du certificat dès la génération.</p></div>
+        </div>
+        <div class="traces-section">
+          <h4>Traces pertinentes</h4>
+          <span class="trace-tag">⚙️ Extrait config FreeRADIUS (eap.conf)</span>
+          <span class="trace-tag">🔐 Commandes OpenSSL génération certificat</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="ac-item">
+      <div class="ac-header" onclick="toggleAC(this)">
+        <span class="ac-code">AC12.04</span>
+        <span class="ac-title">Mesurer un signal</span>
+        <span class="ac-toggle">+</span>
+      </div>
+      <div class="ac-content">
+        <div class="reflexion-grid">
+          <div class="reflexion-item"><h4>Ce que j'ai fait</h4><p>Mesures de puissance et de rapport signal/bruit WiFi avec un analyseur de spectre lors de la SAE1.03. Relevés à différentes distances et à travers différents obstacles.</p></div>
+          <div class="reflexion-item"><h4>Pourquoi je l'ai fait</h4><p>Évaluer la qualité de couverture d'un réseau sans fil et identifier les sources d'interférences pour optimiser le placement des APs.</p></div>
+          <div class="reflexion-item"><h4>Comment je l'ai fait</h4><p>Analyseur de spectre WiFi, application inSSIDer, oscilloscope pour le signal analogique. Mesures relevées dans un tableau structuré distance/puissance/SNR.</p></div>
+          <div class="reflexion-item"><h4>Mes difficultés</h4><p>Interpréter les graphes en temps réel : les valeurs variaient très rapidement. Distinguer les interférences des fluctuations normales du signal était difficile.</p></div>
+          <div class="reflexion-item"><h4>Ce que j'en ai appris</h4><p>La qualité d'un signal WiFi dépend de nombreux facteurs (murs, APs voisins, Bluetooth). Le SNR est plus pertinent que la puissance RSSI seule pour évaluer la qualité réelle.</p></div>
+          <div class="reflexion-item"><h4>Ce que je ferais autrement</h4><p>Faire des séries de mesures à heure fixe pour lisser les variations, et documenter les obstacles présents (murs, portes) sur un plan de salle annoté.</p></div>
+        </div>
+        <div class="traces-section">
+          <h4>Traces pertinentes</h4>
+          <span class="trace-tag">📊 Graphe RSSI/SNR selon distance</span>
+          <span class="trace-tag">🗺 Plan salle annoté avec zones de couverture</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="niveau-section">
+    <div class="niveau-badge but2">BUT 2 – Niveau analytique / réflexif</div>
+
+    <div class="ac-item">
+      <div class="ac-header" onclick="toggleAC(this)">
+        <span class="ac-code">AC22.01</span>
+        <span class="ac-title">Déployer une infrastructure d'accès</span>
+        <span class="ac-toggle">+</span>
+      </div>
+      <div class="ac-content">
+        <div class="reflexion-grid">
+          <div class="reflexion-item"><h4>Ce que j'ai fait</h4><p>Déploiement d'une infrastructure WiFi multi-AP avec contrôleur (Cisco WLC) pour couvrir un bâtiment fictif lors de la SAE2.01. Configuration des SSIDs, VLANs et politiques QoS depuis le contrôleur.</p></div>
+          <div class="reflexion-item"><h4>Pourquoi je l'ai fait</h4><p>Gérer plusieurs APs individuellement n'est pas scalable. Un contrôleur centralise la configuration, facilite le roaming et permet une gestion cohérente des politiques.</p></div>
+          <div class="reflexion-item"><h4>Comment je l'ai fait</h4><p>Cisco WLC en VM, APs en mode LWAPP, interface web du contrôleur pour la gestion centralisée, tests de roaming avec un client mobile en déplacement entre les APs.</p></div>
+          <div class="reflexion-item"><h4>Mes difficultés</h4><p>Le roaming entre APs ne fonctionnait pas correctement : les clients se reconnectaient au lieu de faire un handoff transparent. La puissance d'émission était mal calibrée.</p></div>
+          <div class="reflexion-item"><h4>Ce que j'en ai appris</h4><p>Un déploiement WiFi professionnel nécessite une planification de la couverture (heat map) et un réglage fin des puissances pour éviter le co-channel interference et assurer le roaming.</p></div>
+          <div class="reflexion-item"><h4>Ce que je ferais autrement</h4><p>Réaliser un heat map prévisionnel avant le déploiement avec un outil dédié, et ajuster les puissances de chaque AP indépendamment selon les résultats de mesure.</p></div>
+        </div>
+        <div class="traces-section">
+          <h4>Traces pertinentes</h4>
+          <span class="trace-tag">🗺 Heat map couverture WiFi</span>
+          <span class="trace-tag">⚙️ Config SSID/VLAN WLC</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="ac-item">
+      <div class="ac-header" onclick="toggleAC(this)">
+        <span class="ac-code">AC22.02</span>
+        <span class="ac-title">Configurer des équipements d'interconnexion</span>
+        <span class="ac-toggle">+</span>
+      </div>
+      <div class="ac-content">
+        <div class="reflexion-grid">
+          <div class="reflexion-item"><h4>Ce que j'ai fait</h4><p>Configuration de routeurs Cisco avec OSPF multi-area pour interconnecter 3 sites lors de la SAE2.01. Mise en place des adjacences, redistribution des routes et vérification de la convergence.</p></div>
+          <div class="reflexion-item"><h4>Pourquoi je l'ai fait</h4><p>Permettre la convergence automatique du routage entre sites sans routes statiques manuelles, pour rendre l'infrastructure résiliente aux pannes.</p></div>
+          <div class="reflexion-item"><h4>Comment je l'ai fait</h4><p>GNS3, commandes IOS OSPF (<code>router ospf</code>, <code>area</code>, <code>network</code>). Vérification avec <code>show ip ospf neighbor</code>, <code>show ip route ospf</code> et simulation de panne de lien.</p></div>
+          <div class="reflexion-item"><h4>Mes difficultés</h4><p>Une mauvaise définition des areas OSPF a provoqué une non-convergence. L'area backbone (0) doit être contiguë et tous les autres areas doivent y être rattachés.</p></div>
+          <div class="reflexion-item"><h4>Ce que j'en ai appris</h4><p>OSPF est puissant mais exigeant sur la conception des areas. Une erreur de design est difficile à corriger une fois déployé. La topologie doit être validée sur papier avant configuration.</p></div>
+          <div class="reflexion-item"><h4>Ce que je ferais autrement</h4><p>Dessiner et valider le plan OSPF (areas, router-id, coûts des liens) sur papier avec l'équipe avant toute configuration, pour éviter des erreurs de design coûteuses à corriger.</p></div>
+        </div>
+        <div class="traces-section">
+          <h4>Traces pertinentes</h4>
+          <span class="trace-tag">📐 Plan OSPF multi-area (schéma)</span>
+          <span class="trace-tag">💻 Extrait show ip ospf neighbor</span>
+          <span class="trace-tag">🛣 Table de routage OSPF</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="ac-item">
+      <div class="ac-header" onclick="toggleAC(this)">
+        <span class="ac-code">AC22.03</span>
+        <span class="ac-title">Optimiser les performances réseau</span>
+        <span class="ac-toggle">+</span>
+      </div>
+      <div class="ac-content">
+        <div class="reflexion-grid">
+          <div class="reflexion-item"><h4>Ce que j'ai fait</h4><p>Mise en place de QoS (CBWFQ) pour prioriser le trafic VoIP sur un lien WAN lors de la SAE3.01. Configuration des class-maps, policy-maps et mesures avant/après avec iperf3.</p></div>
+          <div class="reflexion-item"><h4>Pourquoi je l'ai fait</h4><p>Sans QoS, la VoIP subissait latence et gigue élevées lors de pics de téléchargement, rendant les appels inaudibles. Le lien WAN était partagé entre plusieurs types de trafic.</p></div>
+          <div class="reflexion-item"><h4>Comment je l'ai fait</h4><p>Commandes IOS <code>class-map</code>, <code>policy-map</code>, <code>service-policy</code>. Marquage DSCP EF pour la VoIP. Mesures de latence et gigue avec iperf3 et un analyseur RTP.</p></div>
+          <div class="reflexion-item"><h4>Mes difficultés</h4><p>Identifier les flux à prioriser (DSCP vs numéro de port) et calibrer les tailles de queues sans documentation du trafic existant était difficile. Le premier essai sur-allouait la VoIP.</p></div>
+          <div class="reflexion-item"><h4>Ce que j'en ai appris</h4><p>La QoS doit s'appuyer sur une analyse du trafic réel. Marquer le trafic à la source (DSCP) est plus robuste que classifier par port en bordure de réseau.</p></div>
+          <div class="reflexion-item"><h4>Ce que je ferais autrement</h4><p>Capturer et analyser le trafic pendant une période représentative avant de concevoir la politique QoS, et tester avec un outil de simulation de charge réaliste.</p></div>
+        </div>
+        <div class="traces-section">
+          <h4>Traces pertinentes</h4>
+          <span class="trace-tag">⚙️ Extrait policy-map VoIP</span>
+          <span class="trace-tag">📊 Mesures latence/gigue avant-après QoS</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="ac-item">
+      <div class="ac-header" onclick="toggleAC(this)">
+        <span class="ac-code">AC22.04</span>
+        <span class="ac-title">Caractériser un système de transmission</span>
+        <span class="ac-toggle">+</span>
+      </div>
+      <div class="ac-content">
+        <div class="reflexion-grid">
+          <div class="reflexion-item"><h4>Ce que j'ai fait</h4><p>Caractérisation d'un lien xDSL lors de la SAE2.02 : mesure du débit réel, atténuation de ligne, SNR et comparaison avec les débits théoriques selon la formule de Shannon.</p></div>
+          <div class="reflexion-item"><h4>Pourquoi je l'ai fait</h4><p>Comprendre l'écart entre débit théorique et réel, et identifier les facteurs physiques limitants pour conseiller un choix de technologie d'accès adapté.</p></div>
+          <div class="reflexion-item"><h4>Comment je l'ai fait</h4><p>Accès aux statistiques internes du modem xDSL, iperf3 pour les mesures de débit, application de la formule de Shannon. Mesures répétées à différentes heures de la journée.</p></div>
+          <div class="reflexion-item"><h4>Mes difficultés</h4><p>Les mesures variaient significativement selon l'heure (contention réseau). Interpréter les statistiques du modem (FEC corrigés, CRC errors) demandait un vocabulaire technique nouveau.</p></div>
+          <div class="reflexion-item"><h4>Ce que j'en ai appris</h4><p>Le débit réel dépend de facteurs physiques (longueur de ligne, qualité du cuivre) et non-physiques (profil FAI, contention). La formule de Shannon donne une borne théorique jamais atteignable en pratique.</p></div>
+          <div class="reflexion-item"><h4>Ce que je ferais autrement</h4><p>Faire des mesures sur 24h pour capturer toutes les variations, et rédiger un rapport structuré avec hypothèses et incertitudes de mesure plutôt qu'une simple liste de valeurs.</p></div>
+        </div>
+        <div class="traces-section">
+          <h4>Traces pertinentes</h4>
+          <span class="trace-tag">📊 Courbe débit mesuré vs heure</span>
+          <span class="trace-tag">🔢 Calcul Shannon vs débit réel</span>
+          <span class="trace-tag">📋 Statistiques modem xDSL annotées</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== PROGRAMMER ==================== -->
+<div class="card">
+  <h2>💻 Programmer</h2>
+  <p style="color:#556; font-size:14px; margin-top:6px;">
+    Développer des solutions logicielles et automatiser des tâches pour les réseaux et la cybersécurité.
+  </p>
+
+  <div class="niveau-section">
+    <div class="niveau-badge but1">BUT 1 – Niveau descriptif / explicatif</div>
+
+    <div class="ac-item">
+      <div class="ac-header" onclick="toggleAC(this)">
+        <span class="ac-code">AC13.01</span>
+        <span class="ac-title">Développer un script simple</span>
+        <span class="ac-toggle">+</span>
+      </div>
+      <div class="ac-content">
+        <div class="reflexion-grid">
+          <div class="reflexion-item">
+            <h4>Ce que j'ai fait</h4>
+            <p>Dans la SAE1.05, j'ai développé un script Python permettant de lire un fichier CSV d'inventaire réseau, de filtrer les équipements par type et d'afficher un résumé formaté dans le terminal.</p>
+          </div>
+          <div class="reflexion-item">
+            <h4>Pourquoi je l'ai fait</h4>
+            <p>Pour automatiser une tâche répétitive (tri et recherche dans un fichier d'inventaire) qui serait longue à faire manuellement, surtout pour de grands fichiers.</p>
+          </div>
+          <div class="reflexion-item">
+            <h4>Comment je l'ai fait</h4>
+            <p>En Python 3 avec le module <code>csv</code> et <code>argparse</code> pour les paramètres. J'ai utilisé VS Code, la documentation Python.org et les exemples du cours R1.05.</p>
+          </div>
+          <div class="reflexion-item">
+            <h4>Mes difficultés</h4>
+            <p>Gérer les encodages des fichiers CSV (UTF-8 vs Latin-1) a causé des erreurs inattendues. J'ai aussi eu du mal avec la gestion des arguments en ligne de commande avec argparse.</p>
+          </div>
+          <div class="reflexion-item">
+            <h4>Ce que j'en ai appris</h4>
+            <p>Qu'un script simple mais bien construit (entrée/traitement/sortie clairs) est réutilisable. La gestion des exceptions rend le code robuste face aux fichiers mal formatés.</p>
+          </div>
+          <div class="reflexion-item">
+            <h4>Ce que je ferais autrement</h4>
+            <p>J'ajouterais un test unitaire minimal et une gestion explicite de l'encodage dès le départ. Je documenterais aussi l'utilisation du script avec un exemple dans le README.</p>
+          </div>
+        </div>
+        <div class="traces-section">
+          <h4>Traces pertinentes</h4>
+          <span class="trace-tag">🐍 Extrait script Python (fonction filtre)</span>
+          <span class="trace-tag">📄 Exemple fichier CSV d'entrée</span>
+          <span class="trace-tag">🖥 Capture sortie terminal</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="ac-item">
+      <div class="ac-header" onclick="toggleAC(this)">
+        <span class="ac-code">AC13.02</span>
+        <span class="ac-title">Manipuler des données</span>
+        <span class="ac-toggle">+</span>
+      </div>
+      <div class="ac-content">
+        <div class="reflexion-grid">
+          <div class="reflexion-item"><h4>Ce que j'ai fait</h4><p>Traitement d'un fichier de logs Apache (250 000 lignes) lors de la SAE1.05 : extraction des IPs, comptage par code HTTP, identification des ressources les plus demandées.</p></div>
+          <div class="reflexion-item"><h4>Pourquoi je l'ai fait</h4><p>Extraire de l'information utile depuis un volume de données brutes. C'est une compétence directement applicable en SOC ou dans tout rôle d'administrateur système.</p></div>
+          <div class="reflexion-item"><h4>Comment je l'ai fait</h4><p>Python avec <code>re</code> (regex), <code>collections.Counter</code> et <code>pandas</code> pour les statistiques. Visualisation basique avec matplotlib. Tests avec des sous-ensembles du fichier.</p></div>
+          <div class="reflexion-item"><h4>Mes difficultés</h4><p>Parser les lignes malformées (champs manquants) faisait planter le script. Gérer toutes les exceptions correctement prenait plus de temps que le traitement lui-même.</p></div>
+          <div class="reflexion-item"><h4>Ce que j'en ai appris</h4><p>Les données réelles ne sont jamais propres. La robustesse d'un script dépend de sa capacité à gérer les cas limites sans s'arrêter. Logger les lignes ignorées permet de les analyser après.</p></div>
+          <div class="reflexion-item"><h4>Ce que je ferais autrement</h4><p>Utiliser une regex tolérante dès le départ et écrire les lignes non parsées dans un fichier séparé pour les analyser, plutôt que de tout bloquer sur une exception.</p></div>
+        </div>
+        <div class="traces-section">
+          <h4>Traces pertinentes</h4>
+          <span class="trace-tag">🐍 Extrait Python (parsing logs Apache)</span>
+          <span class="trace-tag">📊 Graphe top 10 codes HTTP</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="ac-item">
+      <div class="ac-header" onclick="toggleAC(this)">
+        <span class="ac-code">AC13.03</span>
+        <span class="ac-title">Concevoir une interface web simple</span>
+        <span class="ac-toggle">+</span>
+      </div>
+      <div class="ac-content">
+        <div class="reflexion-grid">
+          <div class="reflexion-item"><h4>Ce que j'ai fait</h4><p>Création du portfolio web (SAE1.04) en HTML5/CSS3 : navigation multi-pages, mise en page responsive avec Flexbox/Grid, section de présentation et de projets.</p></div>
+          <div class="reflexion-item"><h4>Pourquoi je l'ai fait</h4><p>Créer une présence web professionnelle et maîtriser les bases du développement front-end, compétence transversale utile pour tout projet de communication technique.</p></div>
+          <div class="reflexion-item"><h4>Comment je l'ai fait</h4><p>VS Code, HTML sémantique (<code>nav</code>, <code>section</code>, <code>article</code>), CSS Flexbox et Grid. Tests sur Chrome et Firefox avec les DevTools.</p></div>
+          <div class="reflexion-item"><h4>Mes difficultés</h4><p>La mise en page responsive était difficile : ce qui s'affichait bien sur desktop se cassait sur mobile. L'approche "desktop-first" a compliqué les adaptations.</p></div>
+          <div class="reflexion-item"><h4>Ce que j'en ai appris</h4><p>Le responsive design doit être pensé dès la conception (mobile-first). Les DevTools navigateur sont indispensables pour tester les breakpoints et déboguer le CSS.</p></div>
+          <div class="reflexion-item"><h4>Ce que je ferais autrement</h4><p>Commencer par la version mobile puis élargir (approche mobile-first), et définir un système de couleurs et de typographie cohérent dès le départ.</p></div>
+        </div>
+        <div class="traces-section">
+          <h4>Traces pertinentes</h4>
+          <span class="trace-tag">🖥 Capture rendu desktop et mobile</span>
+          <span class="trace-tag">💻 Extrait CSS responsive (media queries)</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="ac-item">
+      <div class="ac-header" onclick="toggleAC(this)">
+        <span class="ac-code">AC13.04</span>
+        <span class="ac-title">Structurer une base de données</span>
+        <span class="ac-toggle">+</span>
+      </div>
+      <div class="ac-content">
+        <div class="reflexion-grid">
+          <div class="reflexion-item"><h4>Ce que j'ai fait</h4><p>Conception d'une BDD relationnelle pour un inventaire réseau (SAE1.05) : modèle conceptuel (MCD), tables équipements/interfaces/VLANs, contraintes d'intégrité, requêtes SQL.</p></div>
+          <div class="reflexion-item"><h4>Pourquoi je l'ai fait</h4><p>Modéliser des données structurées et les interroger efficacement. Un fichier CSV ne permet pas de faire des jointures ou d'assurer la cohérence des données.</p></div>
+          <div class="reflexion-item"><h4>Comment je l'ai fait</h4><p>Modèle conceptuel avec draw.io, implémentation en SQLite, requêtes SQL (<code>JOIN</code>, <code>GROUP BY</code>), interface Python avec le module <code>sqlite3</code>.</p></div>
+          <div class="reflexion-item"><h4>Mes difficultés</h4><p>La normalisation (3NF) était difficile à appliquer : j'avais tendance à tout mettre dans une seule table. Comprendre les dépendances fonctionnelles a nécessité plusieurs itérations.</p></div>
+          <div class="reflexion-item"><h4>Ce que j'en ai appris</h4><p>La modélisation en amont (MCD → MLD → SQL) évite de devoir restructurer la base après coup. Les contraintes <code>FOREIGN KEY</code> protègent l'intégrité référentielle des données.</p></div>
+          <div class="reflexion-item"><h4>Ce que je ferais autrement</h4><p>Valider le modèle conceptuel avec des exemples de données réelles avant de créer les tables, pour s'assurer qu'il couvre tous les cas sans redondances.</p></div>
+        </div>
+        <div class="traces-section">
+          <h4>Traces pertinentes</h4>
+          <span class="trace-tag">📐 Schéma MCD (draw.io)</span>
+          <span class="trace-tag">🗄 Extrait SQL (CREATE TABLE + requête JOIN)</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="niveau-section">
+    <div class="niveau-badge but2">BUT 2 – Niveau analytique / réflexif</div>
+
+    <div class="ac-item">
+      <div class="ac-header" onclick="toggleAC(this)">
+        <span class="ac-code">AC23.01</span>
+        <span class="ac-title">Automatiser des tâches</span>
+        <span class="ac-toggle">+</span>
+      </div>
+      <div class="ac-content">
+        <div class="reflexion-grid">
+          <div class="reflexion-item">
+            <h4>Ce que j'ai fait</h4>
+            <p>J'ai développé un script Bash + Python pour automatiser l'audit de configuration de routeurs Cisco via SSH (Netmiko). Le script collecte la config, vérifie les bonnes pratiques et génère un rapport HTML.</p>
+          </div>
+          <div class="reflexion-item">
+            <h4>Pourquoi je l'ai fait</h4>
+            <p>Dans la SAE2.04, nous devions auditer 12 équipements. Le faire manuellement aurait pris une journée entière et introduit des erreurs humaines. L'automatisation était la seule approche réaliste.</p>
+          </div>
+          <div class="reflexion-item">
+            <h4>Comment je l'ai fait</h4>
+            <p>Python avec Netmiko pour les connexions SSH, expressions régulières pour parser les configs, Jinja2 pour le rapport HTML. Tests sur un environnement GNS3 avant déploiement sur le vrai réseau.</p>
+          </div>
+          <div class="reflexion-item">
+            <h4>Mes difficultés</h4>
+            <p>Les timeouts SSH variaient selon les équipements. J'avais aussi sous-estimé la complexité des cas particuliers dans le parsing de config (commandes sur plusieurs lignes, sections imbriquées).</p>
+          </div>
+          <div class="reflexion-item">
+            <h4>Ce que j'en ai appris</h4>
+            <p>L'importance de tester sur des cas réels avant de considérer un script "terminé". Les parseurs regex sont fragiles face aux variations de format : j'aurais dû utiliser une lib dédiée (CiscoConfParse).</p>
+          </div>
+          <div class="reflexion-item">
+            <h4>Ce que je ferais autrement</h4>
+            <p>Utiliser CiscoConfParse dès le départ pour le parsing, ajouter des logs d'erreur détaillés par équipement, et mettre en place des tests unitaires sur des configs de référence.</p>
+          </div>
+        </div>
+        <div class="traces-section">
+          <h4>Traces pertinentes</h4>
+          <span class="trace-tag">🐍 Extrait script Netmiko (collecte SSH)</span>
+          <span class="trace-tag">📊 Extrait rapport HTML généré</span>
+          <span class="trace-tag">⚙️ Fonction de vérification bonnes pratiques</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="ac-item">
+      <div class="ac-header" onclick="toggleAC(this)">
+        <span class="ac-code">AC23.02</span>
+        <span class="ac-title">Développer une application réseau</span>
+        <span class="ac-toggle">+</span>
+      </div>
+      <div class="ac-content">
+        <div class="reflexion-grid">
+          <div class="reflexion-item"><h4>Ce que j'ai fait</h4><p>Développement d'un scanner réseau en Python (SAE2.04) : découverte des hôtes actifs (ICMP), scan de ports (socket), récupération des bannières de services, sortie formatée.</p></div>
+          <div class="reflexion-item"><h4>Pourquoi je l'ai fait</h4><p>Comprendre le fonctionnement bas-niveau des outils de scan (Nmap) en reconstruisant les mécanismes fondamentaux. Maîtriser les sockets réseau en Python.</p></div>
+          <div class="reflexion-item"><h4>Comment je l'ai fait</h4><p>Python avec les modules <code>socket</code>, <code>subprocess</code> pour ICMP, <code>threading</code> pour le parallélisme. Tests sur un réseau local isolé uniquement.</p></div>
+          <div class="reflexion-item"><h4>Mes difficultés</h4><p>Le scan multi-threadé créait des race conditions dans l'affichage. La gestion des timeouts était délicate : trop court génère des faux négatifs, trop long ralentit tout.</p></div>
+          <div class="reflexion-item"><h4>Ce que j'en ai appris</h4><p>Le GIL Python limite le threading pour les tâches CPU-bound, mais pour les tâches réseau (I/O-bound) <code>asyncio</code> est bien plus adapté et performant.</p></div>
+          <div class="reflexion-item"><h4>Ce que je ferais autrement</h4><p>Utiliser <code>asyncio</code> dès le départ pour la gestion des connexions concurrentes, et implémenter des mocks réseau pour les tests unitaires.</p></div>
+        </div>
+        <div class="traces-section">
+          <h4>Traces pertinentes</h4>
+          <span class="trace-tag">🐍 Extrait scanner (fonction scan_port)</span>
+          <span class="trace-tag">🖥 Exemple sortie scan formatée</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="ac-item">
+      <div class="ac-header" onclick="toggleAC(this)">
+        <span class="ac-code">AC23.03</span>
+        <span class="ac-title">Exploiter des API</span>
+        <span class="ac-toggle">+</span>
+      </div>
+      <div class="ac-content">
+        <div class="reflexion-grid">
+          <div class="reflexion-item"><h4>Ce que j'ai fait</h4><p>Script Python interrogeant l'API REST de Zabbix pour extraire les alertes actives et les envoyer par email (SAE2.04). Authentification par token, filtrage et formatage avec Jinja2.</p></div>
+          <div class="reflexion-item"><h4>Pourquoi je l'ai fait</h4><p>Automatiser le reporting d'incidents sans se connecter manuellement à Zabbix. Démontrer que l'API est plus puissante que l'interface web pour des usages répétitifs.</p></div>
+          <div class="reflexion-item"><h4>Comment je l'ai fait</h4><p>Bibliothèque <code>requests</code>, authentification via token API Zabbix, formatage avec Jinja2, envoi par <code>smtplib</code>. Tests avec le mode debug de Zabbix pour valider les requêtes JSON-RPC.</p></div>
+          <div class="reflexion-item"><h4>Mes difficultés</h4><p>La pagination de l'API et la gestion des tokens (expiration) ont nécessité plus de code que prévu. La documentation JSON-RPC de Zabbix n'est pas toujours exhaustive.</p></div>
+          <div class="reflexion-item"><h4>Ce que j'en ai appris</h4><p>Les API REST nécessitent une gestion robuste des erreurs HTTP et des tokens. Lire et comprendre la documentation avant de coder évite de découvrir des limitations en cours de route.</p></div>
+          <div class="reflexion-item"><h4>Ce que je ferais autrement</h4><p>Utiliser un wrapper Python dédié (<code>py-zabbix</code>) plutôt que d'appeler l'API manuellement, et stocker les tokens dans des variables d'environnement, pas dans le code.</p></div>
+        </div>
+        <div class="traces-section">
+          <h4>Traces pertinentes</h4>
+          <span class="trace-tag">🐍 Extrait Python (appel API Zabbix)</span>
+          <span class="trace-tag">📧 Exemple email d'alerte généré</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="ac-item">
+      <div class="ac-header" onclick="toggleAC(this)">
+        <span class="ac-code">AC23.04</span>
+        <span class="ac-title">Sécuriser une application</span>
+        <span class="ac-toggle">+</span>
+      </div>
+      <div class="ac-content">
+        <div class="reflexion-grid">
+          <div class="reflexion-item"><h4>Ce que j'ai fait</h4><p>Audit et correction d'une application web Python Flask vulnérable (SAE2.03) : injection SQL, XSS stockée, IDOR et mauvaise gestion des sessions identifiés puis corrigés.</p></div>
+          <div class="reflexion-item"><h4>Pourquoi je l'ai fait</h4><p>Apprendre à identifier et corriger les vulnérabilités applicatives de l'OWASP Top 10, les plus fréquentes dans les applications web réelles.</p></div>
+          <div class="reflexion-item"><h4>Comment je l'ai fait</h4><p>Burp Suite pour la découverte, correction du code source (requêtes paramétrées, filtrage des sorties, CSRF tokens, cookies <code>HttpOnly</code>/Secure). Validation avec re-test Burp.</p></div>
+          <div class="reflexion-item"><h4>Mes difficultés</h4><p>Comprendre l'injection SQL "blind" (sans message d'erreur visible) était difficile à exploiter et donc à corriger complètement. Les XSS stockées demandent de neutraliser à deux endroits (entrée et sortie).</p></div>
+          <div class="reflexion-item"><h4>Ce que j'en ai appris</h4><p>La sécurité applicative doit être intégrée dès la conception (Secure by Design). Les requêtes paramétrées éliminent les injections SQL à la source, contrairement aux filtres en amont.</p></div>
+          <div class="reflexion-item"><h4>Ce que je ferais autrement</h4><p>Intégrer un outil SAST (analyse statique) dans le pipeline de développement pour détecter les vulnérabilités avant le déploiement, pas après un audit.</p></div>
+        </div>
+        <div class="traces-section">
+          <h4>Traces pertinentes</h4>
+          <span class="trace-tag">🔍 Rapport Burp Suite (vulnérabilités)</span>
+          <span class="trace-tag">🔧 Extrait code corrigé (injection SQL)</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== SECURISER ==================== -->
+<div class="card">
+  <h2>🔐 Sécuriser</h2>
+  <p style="color:#556; font-size:14px; margin-top:6px;">
+    Concevoir et mettre en œuvre des solutions de cybersécurité pour protéger les systèmes d'information.
+  </p>
+
+  <div class="niveau-section">
+    <div class="niveau-badge but1">BUT 1 – Niveau descriptif / explicatif</div>
+
+    <div class="ac-item">
+      <div class="ac-header" onclick="toggleAC(this)">
+        <span class="ac-code">AC24.01</span>
+        <span class="ac-title">Appliquer les bonnes pratiques cybersécurité</span>
+        <span class="ac-toggle">+</span>
+      </div>
+      <div class="ac-content">
+        <div class="reflexion-grid">
+          <div class="reflexion-item">
+            <h4>Ce que j'ai fait</h4>
+            <p>Dans la SAE2.03, j'ai appliqué un durcissement basique d'un serveur Linux Debian : désactivation des services inutiles, mise à jour du système, configuration SSH sécurisée (clé publique, désactivation root), et mise en place de fail2ban.</p>
+          </div>
+          <div class="reflexion-item">
+            <h4>Pourquoi je l'ai fait</h4>
+            <p>Un serveur Linux installé par défaut expose de nombreuses surfaces d'attaque. Le durcissement est une première ligne de défense indispensable avant d'exposer le service.</p>
+          </div>
+          <div class="reflexion-item">
+            <h4>Comment je l'ai fait</h4>
+            <p>En suivant un guide de durcissement CIS Debian, en utilisant <code>systemctl</code> pour désactiver les services, et en modifiant <code>/etc/ssh/sshd_config</code>. Tests de vérification avec Lynis (outil d'audit).</p>
+          </div>
+          <div class="reflexion-item">
+            <h4>Mes difficultés</h4>
+            <p>Me couper de l'accès SSH en désactivant le mot de passe avant d'avoir bien configuré les clés. Il a fallu accéder en console pour corriger.</p>
+          </div>
+          <div class="reflexion-item">
+            <h4>Ce que j'en ai appris</h4>
+            <p>L'importance de tester chaque modification de sécurité depuis une session SSH de secours ouverte. Les bonnes pratiques ne sont pas magiques : elles demandent une application méthodique et des tests.</p>
+          </div>
+          <div class="reflexion-item">
+            <h4>Ce que je ferais autrement</h4>
+            <p>Toujours garder une session console ou une session SSH de secours ouverte pendant la configuration. Utiliser un script de durcissement versionné plutôt que des commandes manuelles.</p>
+          </div>
+        </div>
+        <div class="traces-section">
+          <h4>Traces pertinentes</h4>
+          <span class="trace-tag">⚙️ Extrait sshd_config durci</span>
+          <span class="trace-tag">📋 Rapport Lynis (avant/après)</span>
+          <span class="trace-tag">🔧 Commandes désactivation services</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="ac-item">
+      <div class="ac-header" onclick="toggleAC(this)">
+        <span class="ac-code">AC24.02</span>
+        <span class="ac-title">Mettre en œuvre des outils fondamentaux</span>
+        <span class="ac-toggle">+</span>
+      </div>
+      <div class="ac-content">
+        <div class="reflexion-grid">
+          <div class="reflexion-item"><h4>Ce que j'ai fait</h4><p>Configuration d'un pare-feu iptables sur Linux lors de la SAE2.03 : règles INPUT/OUTPUT/FORWARD, NAT (masquerade), journalisation des paquets bloqués et persistance au redémarrage.</p></div>
+          <div class="reflexion-item"><h4>Pourquoi je l'ai fait</h4><p>Contrôler précisément les flux réseau autorisés sur un serveur Linux exposé, en appliquant une politique de moindre exposition.</p></div>
+          <div class="reflexion-item"><h4>Comment je l'ai fait</h4><p>iptables en CLI, script bash pour la persistance, politique par défaut <code>DROP</code> sur INPUT. Tests depuis une machine externe avec nmap et des scans de ports.</p></div>
+          <div class="reflexion-item"><h4>Mes difficultés</h4><p>L'ordre des règles iptables est crucial et peu intuitif. Une règle ACCEPT placée avant un DROP fait en sorte que le DROP n'est jamais atteint. Plusieurs erreurs de ce type avant de comprendre.</p></div>
+          <div class="reflexion-item"><h4>Ce que j'en ai appris</h4><p>Un pare-feu "default deny" (tout bloquer, n'autoriser que l'indispensable) est bien plus sûr que l'inverse. La politique par défaut doit être DROP, pas ACCEPT.</p></div>
+          <div class="reflexion-item"><h4>Ce que je ferais autrement</h4><p>Utiliser nftables (successeur d'iptables) qui a une syntaxe plus cohérente et des performances meilleures, ou UFW pour simplifier la gestion sur Debian.</p></div>
+        </div>
+        <div class="traces-section">
+          <h4>Traces pertinentes</h4>
+          <span class="trace-tag">🔥 Script iptables complet commenté</span>
+          <span class="trace-tag">🔍 Résultat nmap avant/après filtrage</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="ac-item">
+      <div class="ac-header" onclick="toggleAC(this)">
+        <span class="ac-code">AC24.03</span>
+        <span class="ac-title">Sécuriser les services</span>
+        <span class="ac-toggle">+</span>
+      </div>
+      <div class="ac-content">
+        <div class="reflexion-grid">
+          <div class="reflexion-item"><h4>Ce que j'ai fait</h4><p>Mise en place de HTTPS avec TLS 1.3 sur Apache (SAE2.03) : génération de certificat auto-signé avec OpenSSL, configuration du cipher suite, activation HSTS.</p></div>
+          <div class="reflexion-item"><h4>Pourquoi je l'ai fait</h4><p>Protéger la confidentialité et l'intégrité des données en transit. Un service web sans HTTPS expose les échanges en clair sur le réseau.</p></div>
+          <div class="reflexion-item"><h4>Comment je l'ai fait</h4><p>OpenSSL pour la génération des clés et certificats, configuration <code>/etc/apache2/sites-available/</code>, validation avec sslyze et SSL Labs (score visé : A).</p></div>
+          <div class="reflexion-item"><h4>Mes difficultés</h4><p>Configurer la chaîne de certificats complète (CA → certificat serveur) dans Apache. Un certificat mal chaîné est accepté par les navigateurs locaux mais rejeté par les clients distants.</p></div>
+          <div class="reflexion-item"><h4>Ce que j'en ai appris</h4><p>TLS n'est pas juste "mettre un cadenas" : le cipher suite, la version TLS minimum (≥1.2) et HSTS impactent directement la sécurité. SSLv3, TLS 1.0 et 1.1 sont obsolètes et vulnérables.</p></div>
+          <div class="reflexion-item"><h4>Ce que je ferais autrement</h4><p>Utiliser Let's Encrypt avec Certbot pour les services publics (renouvellement automatique, confiance navigateurs d'emblée), et réserver les certificats auto-signés aux environnements internes.</p></div>
+        </div>
+        <div class="traces-section">
+          <h4>Traces pertinentes</h4>
+          <span class="trace-tag">⚙️ Extrait VirtualHost Apache (TLS config)</span>
+          <span class="trace-tag">📊 Rapport sslyze (score)</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="ac-item">
+      <div class="ac-header" onclick="toggleAC(this)">
+        <span class="ac-code">AC24.04</span>
+        <span class="ac-title">Choisir des outils cryptographiques</span>
+        <span class="ac-toggle">+</span>
+      </div>
+      <div class="ac-content">
+        <div class="reflexion-grid">
+          <div class="reflexion-item"><h4>Ce que j'ai fait</h4><p>Comparaison et mise en œuvre d'algorithmes cryptographiques en TP : AES-256-GCM pour le chiffrement symétrique, SHA-256 pour les hashes, RSA-4096 et ECDSA P-256 pour les signatures.</p></div>
+          <div class="reflexion-item"><h4>Pourquoi je l'ai fait</h4><p>Comprendre les forces et faiblesses de chaque algorithme pour choisir le bon selon le besoin : confidentialité, intégrité ou authenticité, avec les bons paramètres.</p></div>
+          <div class="reflexion-item"><h4>Comment je l'ai fait</h4><p>OpenSSL en ligne de commande, bibliothèque Python <code>cryptography</code>. Benchmarks de performance RSA vs ECDSA et comparaison des tailles de clés à sécurité équivalente.</p></div>
+          <div class="reflexion-item"><h4>Mes difficultés</h4><p>Comprendre pourquoi RSA ne doit pas être utilisé directement pour chiffrer des données (lenteur, taille limitée, padding obligatoire) mais uniquement pour l'échange de clés symétriques.</p></div>
+          <div class="reflexion-item"><h4>Ce que j'en ai appris</h4><p>Le chiffrement hybride (ECDH pour l'échange de clé + AES-GCM pour les données) est la bonne pratique. MD5 et SHA-1 sont cassés et ne doivent plus être utilisés en production.</p></div>
+          <div class="reflexion-item"><h4>Ce que je ferais autrement</h4><p>Partir des cas d'usage concrets (chiffrement de fichier, signature de document, échange de clé) pour choisir l'algorithme, et ne jamais implémenter soi-même la cryptographie.</p></div>
+        </div>
+        <div class="traces-section">
+          <h4>Traces pertinentes</h4>
+          <span class="trace-tag">🔐 Commandes OpenSSL (génération clés, chiffrement)</span>
+          <span class="trace-tag">📊 Tableau comparatif algorithmes (performance/sécurité)</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="ac-item">
+      <div class="ac-header" onclick="toggleAC(this)">
+        <span class="ac-code">AC24.05</span>
+        <span class="ac-title">Identifier les types d'attaques</span>
+        <span class="ac-toggle">+</span>
+      </div>
+      <div class="ac-content">
+        <div class="reflexion-grid">
+          <div class="reflexion-item"><h4>Ce que j'ai fait</h4><p>Analyse de 5 scénarios d'attaques en TP : ARP spoofing, Man-in-the-Middle, brute force SSH, injection SQL basique et phishing par email. Observation et identification des traces réseau.</p></div>
+          <div class="reflexion-item"><h4>Pourquoi je l'ai fait</h4><p>Comprendre les mécanismes des attaques courantes pour être capable de les détecter et de mettre en place les contre-mesures adaptées. "Penser comme l'attaquant."</p></div>
+          <div class="reflexion-item"><h4>Comment je l'ai fait</h4><p>VMs isolées (Kali attaquant, Debian cible), outils <code>arpspoof</code>, <code>hydra</code>, <code>sqlmap</code> en environnement de test. Capture Wireshark pour visualiser les traces réseau de chaque attaque.</p></div>
+          <div class="reflexion-item"><h4>Mes difficultés</h4><p>Identifier les trames ARP malveillantes parmi le trafic légitime dans Wireshark était difficile sans connaître la baseline du réseau. Les attaques sont plus subtiles que prévu.</p></div>
+          <div class="reflexion-item"><h4>Ce que j'en ai appris</h4><p>Chaque attaque a une empreinte réseau distinctive. La connaissance des attaques est indispensable pour configurer les détections (IDS, règles de filtrage, SIEM) de manière pertinente.</p></div>
+          <div class="reflexion-item"><h4>Ce que je ferais autrement</h4><p>Capturer le trafic normal avant de lancer les attaques pour avoir une baseline. La comparaison "avant/après" rend l'identification des anomalies beaucoup plus simple.</p></div>
+        </div>
+        <div class="traces-section">
+          <h4>Traces pertinentes</h4>
+          <span class="trace-tag">🔍 Capture Wireshark ARP spoofing annoté</span>
+          <span class="trace-tag">📋 Tableau attaques / outils / contre-mesures</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="niveau-section">
+    <div class="niveau-badge but2">BUT 2 – Niveau analytique / réflexif</div>
+
+    <div class="ac-item">
+      <div class="ac-header" onclick="toggleAC(this)">
+        <span class="ac-code">AC34.01</span>
+        <span class="ac-title">Participer à une analyse de risque</span>
+        <span class="ac-toggle">+</span>
+      </div>
+      <div class="ac-content">
+        <div class="reflexion-grid">
+          <div class="reflexion-item">
+            <h4>Ce que j'ai fait</h4>
+            <p>Dans R3.Cyber.16, j'ai participé à une analyse de risque EBIOS RM simplifiée sur un SI fictif d'une PME industrielle : identification des biens supports, des sources de risque et des scénarios stratégiques.</p>
+          </div>
+          <div class="reflexion-item">
+            <h4>Pourquoi je l'ai fait</h4>
+            <p>Pour comprendre comment structurer une analyse de risque avant un pentest : sans cette étape, le test n'est pas ciblé et peut manquer les menaces les plus réalistes pour l'organisation.</p>
+          </div>
+          <div class="reflexion-item">
+            <h4>Comment je l'ai fait</h4>
+            <p>En suivant la méthode EBIOS RM de l'ANSSI (atelier 1 à 3), en utilisant le tableur fourni en cours et en m'appuyant sur les guides sectoriels disponibles sur le site de l'ANSSI.</p>
+          </div>
+          <div class="reflexion-item">
+            <h4>Mes difficultés</h4>
+            <p>Évaluer la vraisemblance et l'impact des scénarios de manière objective est difficile sans retour d'expérience métier réel. Nos estimations étaient parfois trop pessimistes ou trop optimistes.</p>
+          </div>
+          <div class="reflexion-item">
+            <h4>Ce que j'en ai appris</h4>
+            <p>L'analyse de risque n'est pas une science exacte : elle nécessite des hypothèses explicites et une revue collégiale. La méthode EBIOS RM structure bien la réflexion mais demande de l'expérience pour être pertinente.</p>
+          </div>
+          <div class="reflexion-item">
+            <h4>Ce que je ferais autrement</h4>
+            <p>Impliquer un "expert métier" fictif dès la phase de cadrage pour avoir des hypothèses d'impact plus réalistes. Documenter clairement les hypothèses retenues dans le rapport.</p>
+          </div>
+        </div>
+        <div class="traces-section">
+          <h4>Traces pertinentes</h4>
+          <span class="trace-tag">📋 Extrait tableau EBIOS (biens supports)</span>
+          <span class="trace-tag">📊 Cartographie sources de risque</span>
+          <span class="trace-tag">📄 Scénarios stratégiques retenus</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="ac-item">
+      <div class="ac-header" onclick="toggleAC(this)">
+        <span class="ac-code">AC34.02</span>
+        <span class="ac-title">Mettre en œuvre des outils avancés</span>
+        <span class="ac-toggle">+</span>
+      </div>
+      <div class="ac-content">
+        <div class="reflexion-grid">
+          <div class="reflexion-item"><h4>Ce que j'ai fait</h4><p>Déploiement et configuration d'un SIEM Wazuh lors de la SAE4.Cyber.01 : agents sur les hôtes Windows/Linux, règles de détection personnalisées, intégration des logs réseau et dashboard Kibana.</p></div>
+          <div class="reflexion-item"><h4>Pourquoi je l'ai fait</h4><p>Centraliser la surveillance de sécurité de l'infrastructure et corréler des événements provenant de sources multiples, ce qu'un outil isolé ne peut pas faire.</p></div>
+          <div class="reflexion-item"><h4>Comment je l'ai fait</h4><p>Wazuh server + Elasticsearch + Kibana (stack ELK), agents déployés par script Ansible, règles personnalisées en XML, intégration Syslog pour les équipements réseau.</p></div>
+          <div class="reflexion-item"><h4>Mes difficultés</h4><p>Le volume de logs bruts généré par les agents submergeait le système. Sans tuning, tout événement déclenchait une alerte. Il a fallu filtrer et prioriser dès la collecte.</p></div>
+          <div class="reflexion-item"><h4>Ce que j'en ai appris</h4><p>Un SIEM sans tuning est inutile : trop d'alertes tue l'alerte. La qualité des règles de détection est plus importante que la quantité de logs collectés.</p></div>
+          <div class="reflexion-item"><h4>Ce que je ferais autrement</h4><p>Commencer par un périmètre réduit (2-3 hôtes critiques) avec des règles éprouvées (OOTB Wazuh), puis élargir progressivement plutôt que tout collecter dès le départ.</p></div>
+        </div>
+        <div class="traces-section">
+          <h4>Traces pertinentes</h4>
+          <span class="trace-tag">📊 Dashboard Wazuh (capture)</span>
+          <span class="trace-tag">⚙️ Extrait règle de détection personnalisée (XML)</span>
+          <span class="trace-tag">📜 Script déploiement agent (Ansible)</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="ac-item">
+      <div class="ac-header" onclick="toggleAC(this)">
+        <span class="ac-code">AC34.03</span>
+        <span class="ac-title">Sécuriser les systèmes</span>
+        <span class="ac-toggle">+</span>
+      </div>
+      <div class="ac-content">
+        <div class="reflexion-grid">
+          <div class="reflexion-item"><h4>Ce que j'ai fait</h4><p>Durcissement d'un Windows Server 2019 (SAE4.Cyber.01) selon le CIS Benchmark : audit des droits, désactivation SMBv1, déploiement AppLocker, activation Windows Defender ATP. Scoring avec CIS-CAT.</p></div>
+          <div class="reflexion-item"><h4>Pourquoi je l'ai fait</h4><p>Windows est la cible la plus fréquente des attaques en entreprise. Le durcissement selon un référentiel reconnu (CIS) réduit drastiquement la surface d'attaque de manière documentée.</p></div>
+          <div class="reflexion-item"><h4>Comment je l'ai fait</h4><p>CIS Benchmark Windows Server 2019 v2, script PowerShell pour automatiser les vérifications, GPO pour déployer les modifications, outil CIS-CAT pour le scoring avant/après.</p></div>
+          <div class="reflexion-item"><h4>Mes difficultés</h4><p>Certaines recommandations CIS cassaient des applications métier (désactivation de services utilisés implicitement par des logiciels tiers). Trouver l'équilibre sécurité/fonctionnalité était complexe.</p></div>
+          <div class="reflexion-item"><h4>Ce que j'en ai appris</h4><p>Le durcissement demande de connaître les dépendances applicatives. Appliquer un benchmark tel quel sans test de compatibilité peut mettre hors service des fonctions critiques en production.</p></div>
+          <div class="reflexion-item"><h4>Ce que je ferais autrement</h4><p>Tester toutes les modifications en environnement de préproduction avant production, et documenter les exceptions au benchmark avec leur justification métier.</p></div>
+        </div>
+        <div class="traces-section">
+          <h4>Traces pertinentes</h4>
+          <span class="trace-tag">📊 Rapport CIS-CAT (score avant/après)</span>
+          <span class="trace-tag">💻 Extrait script PowerShell durcissement</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="ac-item">
+      <div class="ac-header" onclick="toggleAC(this)">
+        <span class="ac-code">AC34.04</span>
+        <span class="ac-title">Proposer une architecture sécurisée</span>
+        <span class="ac-toggle">+</span>
+      </div>
+      <div class="ac-content">
+        <div class="reflexion-grid">
+          <div class="reflexion-item"><h4>Ce que j'ai fait</h4><p>Conception d'une architecture réseau sécurisée pour une PME (SAE4.Cyber.01) : DMZ, segmentation VLAN par fonction, pare-feu périmétrique et interne, bastion SSH, accès VPN.</p></div>
+          <div class="reflexion-item"><h4>Pourquoi je l'ai fait</h4><p>Mettre en pratique le principe de défense en profondeur : plusieurs couches de sécurité indépendantes font qu'une compromission d'une couche ne suffit pas à atteindre les données critiques.</p></div>
+          <div class="reflexion-item"><h4>Comment je l'ai fait</h4><p>Draw.io pour les schémas, documentation technique avec justification de chaque choix de sécurité en regard des menaces identifiées, présentation orale au "client fictif" (enseignant).</p></div>
+          <div class="reflexion-item"><h4>Mes difficultés</h4><p>Trouver l'équilibre entre sécurité et praticabilité : une architecture trop cloisonnée nuit à la productivité et génère de la résistance des utilisateurs, ce qui conduit à des contournements.</p></div>
+          <div class="reflexion-item"><h4>Ce que j'en ai appris</h4><p>Une bonne architecture de sécurité s'appuie sur des principes (moindre privilège, séparation des rôles) mais doit s'adapter aux contraintes métier réelles pour être effectivement appliquée.</p></div>
+          <div class="reflexion-item"><h4>Ce que je ferais autrement</h4><p>Inclure dès la phase de conception une cartographie des flux légitimes nécessaires, pour ne pas bloquer l'activité lors de l'implémentation des règles de filtrage.</p></div>
+        </div>
+        <div class="traces-section">
+          <h4>Traces pertinentes</h4>
+          <span class="trace-tag">📐 Schéma architecture sécurisée (draw.io)</span>
+          <span class="trace-tag">📋 Justification des choix de sécurité</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="ac-item">
+      <div class="ac-header" onclick="toggleAC(this)">
+        <span class="ac-code">AC34.05</span>
+        <span class="ac-title">Rédiger un rapport d'audit</span>
+        <span class="ac-toggle">+</span>
+      </div>
+      <div class="ac-content">
+        <div class="reflexion-grid">
+          <div class="reflexion-item"><h4>Ce que j'ai fait</h4><p>Rédaction d'un rapport d'audit de sécurité complet suite au pentest R3.Cyber.16 : executive summary, description des vulnérabilités avec score CVSS 3.1, preuves (captures), plan de remédiation priorisé.</p></div>
+          <div class="reflexion-item"><h4>Pourquoi je l'ai fait</h4><p>Un pentest sans rapport n'a aucune valeur. Le rapport est le livrable client : il doit être compréhensible par des profils techniques et non-techniques (DSI, direction).</p></div>
+          <div class="reflexion-item"><h4>Comment je l'ai fait</h4><p>Template de rapport professionnel (inspiré des standards ANSSI), scoring CVSS 3.1 via le calculateur officiel, recommandations de remédiation classées par criticité et délai.</p></div>
+          <div class="reflexion-item"><h4>Mes difficultés</h4><p>Rédiger l'executive summary (lisible par un DSI non-technique) en restant précis sans jargon. Expliquer une vulnérabilité technique à un public non-technique est un vrai exercice de vulgarisation.</p></div>
+          <div class="reflexion-item"><h4>Ce que j'en ai appris</h4><p>La qualité de rédaction d'un rapport d'audit est aussi importante que les vulnérabilités trouvées. Un rapport illisible ou mal structuré ne sera pas lu, donc les failles resteront non corrigées.</p></div>
+          <div class="reflexion-item"><h4>Ce que je ferais autrement</h4><p>Faire relire l'executive summary par une personne hors domaine technique pour valider la clarté. Prendre des notes détaillées pendant le pentest pour ne pas reconstituer les preuves après coup.</p></div>
+        </div>
+        <div class="traces-section">
+          <h4>Traces pertinentes</h4>
+          <span class="trace-tag">📄 Executive summary (extrait anonymisé)</span>
+          <span class="trace-tag">📊 Tableau vulnérabilités CVSS</span>
+          <span class="trace-tag">📋 Plan de remédiation priorisé</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== SURVEILLER ==================== -->
+<div class="card">
+  <h2>👁 Surveiller</h2>
+  <p style="color:#556; font-size:14px; margin-top:6px;">
+    Détecter, analyser et répondre aux incidents de sécurité sur les systèmes d'information.
+  </p>
+
+  <div class="niveau-section">
+    <div class="niveau-badge but1">BUT 1 – Niveau descriptif / explicatif</div>
+
+    <div class="ac-item">
+      <div class="ac-header" onclick="toggleAC(this)">
+        <span class="ac-code">AC25.01</span>
+        <span class="ac-title">Administrer les protections anti-malware</span>
+        <span class="ac-toggle">+</span>
+      </div>
+      <div class="ac-content">
+        <div class="reflexion-grid">
+          <div class="reflexion-item"><h4>Ce que j'ai fait</h4><p>Configuration de ClamAV sur un serveur Linux lors de la SAE2.03 : installation, mise à jour automatique des signatures via freshclam, scan planifié par cron, gestion des fichiers en quarantaine.</p></div>
+          <div class="reflexion-item"><h4>Pourquoi je l'ai fait</h4><p>Protéger un serveur de fichiers partagé contre les malwares transmis par les utilisateurs Windows, qui ne seraient pas détectés par leur antivirus local si le fichier arrive chiffré.</p></div>
+          <div class="reflexion-item"><h4>Comment je l'ai fait</h4><p>Packages <code>clamav</code> et <code>clamav-daemon</code>, configuration de freshclam pour les MAJ quotidiennes, cron pour les scans nocturnes, analyse des logs de détection dans <code>/var/log/clamav/</code>.</p></div>
+          <div class="reflexion-item"><h4>Mes difficultés</h4><p>ClamAV génère beaucoup de faux positifs sur certains types de fichiers (archives, binaires packés). Configurer les exclusions sans créer de brèches dans la protection demandait de l'analyse.</p></div>
+          <div class="reflexion-item"><h4>Ce que j'en ai appris</h4><p>Un antivirus n'est qu'une couche parmi d'autres. Sur Linux, ClamAV est surtout utile pour protéger les clients Windows qui partagent des fichiers via Samba : il ne protège pas le serveur lui-même.</p></div>
+          <div class="reflexion-item"><h4>Ce que je ferais autrement</h4><p>Mettre en place une vraie quarantaine automatique (déplacer dans un dossier isolé) plutôt qu'une simple journalisation, pour analyser les faux positifs avant suppression définitive.</p></div>
+        </div>
+        <div class="traces-section">
+          <h4>Traces pertinentes</h4>
+          <span class="trace-tag">⚙️ Extrait config ClamAV (exclusions)</span>
+          <span class="trace-tag">📋 Entrée crontab scan planifié</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="ac-item">
+      <div class="ac-header" onclick="toggleAC(this)">
+        <span class="ac-code">AC25.02</span>
+        <span class="ac-title">Utiliser des outils de test</span>
+        <span class="ac-toggle">+</span>
+      </div>
+      <div class="ac-content">
+        <div class="reflexion-grid">
+          <div class="reflexion-item"><h4>Ce que j'ai fait</h4><p>Utilisation de Nmap et OpenVAS en TP pour évaluer la surface d'attaque d'une infrastructure de test : scan de ports, détection d'OS et de versions de services, scan de vulnérabilités.</p></div>
+          <div class="reflexion-item"><h4>Pourquoi je l'ai fait</h4><p>Apprendre à évaluer la posture de sécurité d'un système avant qu'un attaquant ne le fasse, pour identifier et corriger les failles en priorité.</p></div>
+          <div class="reflexion-item"><h4>Comment je l'ai fait</h4><p>Nmap avec options <code>-sV -O -A</code> pour la détection de versions/OS, OpenVAS (Greenbone) pour les vulnérabilités, rapport PDF généré et analysé manuellement.</p></div>
+          <div class="reflexion-item"><h4>Mes difficultés</h4><p>Distinguer les vraies vulnérabilités des faux positifs OpenVAS : certains plugins détectent une version vulnérable sans vérifier si le patch a été appliqué, ce qui gonfle artificiellement les résultats.</p></div>
+          <div class="reflexion-item"><h4>Ce que j'en ai appris</h4><p>Un scanner de vulnérabilités donne des pistes, pas des certitudes. Chaque résultat doit être vérifié manuellement (patch level réel, contexte d'exposition) avant d'être reporté.</p></div>
+          <div class="reflexion-item"><h4>Ce que je ferais autrement</h4><p>Croiser les résultats OpenVAS avec la CVE database et vérifier le patch level réel du système avant de conclure à une vulnérabilité exploitable, pour éviter les faux positifs dans le rapport.</p></div>
+        </div>
+        <div class="traces-section">
+          <h4>Traces pertinentes</h4>
+          <span class="trace-tag">🗺 Résultat Nmap annoté</span>
+          <span class="trace-tag">📊 Extrait rapport OpenVAS (top vulnérabilités)</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="ac-item">
+      <div class="ac-header" onclick="toggleAC(this)">
+        <span class="ac-code">AC25.03</span>
+        <span class="ac-title">Analyser des logs</span>
+        <span class="ac-toggle">+</span>
+      </div>
+      <div class="ac-content">
+        <div class="reflexion-grid">
+          <div class="reflexion-item">
+            <h4>Ce que j'ai fait</h4>
+            <p>J'ai analysé les logs Apache et auth.log d'un serveur Linux après une simulation d'attaque par force brute SSH. J'ai identifié les IPs sources, les patterns d'attaque et les tentatives réussies.</p>
+          </div>
+          <div class="reflexion-item">
+            <h4>Pourquoi je l'ai fait</h4>
+            <p>Pour apprendre à détecter des comportements anormaux dans des logs système, compétence fondamentale pour tout travail en SOC ou en réponse à incident.</p>
+          </div>
+          <div class="reflexion-item">
+            <h4>Comment je l'ai fait</h4>
+            <p>Avec <code>grep</code>, <code>awk</code> et <code>cut</code> en ligne de commande pour filtrer et compter les tentatives par IP. J'ai aussi utilisé <code>fail2ban-regex</code> pour tester des règles de détection.</p>
+          </div>
+          <div class="reflexion-item">
+            <h4>Mes difficultés</h4>
+            <p>Le volume de logs était important et les commandes shell complexes à chaîner. Distinguer un trafic légitime d'une attaque n'est pas toujours évident sans connaître le comportement normal du serveur.</p>
+          </div>
+          <div class="reflexion-item">
+            <h4>Ce que j'en ai appris</h4>
+            <p>L'analyse de logs demande une connaissance préalable de ce qui est "normal" sur le système. Les outils en ligne de commande sont puissants mais une solution SIEM centralise et facilite la corrélation d'événements.</p>
+          </div>
+          <div class="reflexion-item">
+            <h4>Ce que je ferais autrement</h4>
+            <p>Mettre en place une baseline du trafic normal avant de commencer l'analyse. Utiliser des outils comme GoAccess ou ELK pour visualiser les logs plutôt que de tout faire en CLI.</p>
+          </div>
+        </div>
+        <div class="traces-section">
+          <h4>Traces pertinentes</h4>
+          <span class="trace-tag">🔍 Extrait auth.log annoté (tentatives SSH)</span>
+          <span class="trace-tag">💻 Commandes grep/awk utilisées</span>
+          <span class="trace-tag">📊 Tableau IPs sources / nb tentatives</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="niveau-section">
+    <div class="niveau-badge but2">BUT 2 – Niveau analytique / réflexif</div>
+
+    <div class="ac-item">
+      <div class="ac-header" onclick="toggleAC(this)">
+        <span class="ac-code">AC35.01</span>
+        <span class="ac-title">Surveiller l'activité d'un SI</span>
+        <span class="ac-toggle">+</span>
+      </div>
+      <div class="ac-content">
+        <div class="reflexion-grid">
+          <div class="reflexion-item"><h4>Ce que j'ai fait</h4><p>Mise en place d'un tableau de bord de supervision sécurité avec Wazuh + Kibana (SAE4.Cyber.01) : alertes temps réel, corrélation d'événements, détection d'indicateurs de compromission (IOC).</p></div>
+          <div class="reflexion-item"><h4>Pourquoi je l'ai fait</h4><p>Avoir une visibilité centralisée sur l'activité de sécurité et réduire le temps de détection des incidents. Sans surveillance active, les compromissions peuvent passer inaperçues des semaines.</p></div>
+          <div class="reflexion-item"><h4>Comment je l'ai fait</h4><p>Wazuh avec règles personnalisées, index patterns Kibana, dashboards par catégorie d'événement (authentifications, modifications fichiers, connexions réseau suspectes), alertes email.</p></div>
+          <div class="reflexion-item"><h4>Mes difficultés</h4><p>La corrélation temporelle d'événements distribués était difficile : un scan réseau + une tentative d'exploitation 10 minutes après ne sont pas automatiquement liés sans règle de corrélation.</p></div>
+          <div class="reflexion-item"><h4>Ce que j'en ai appris</h4><p>La détection d'attaques avancées nécessite une corrélation temporelle et contextuelle que les règles simples ne couvrent pas. Le SOAR (orchestration de réponse) est l'étape suivante naturelle.</p></div>
+          <div class="reflexion-item"><h4>Ce que je ferais autrement</h4><p>Implémenter des règles de corrélation multi-événements (Sigma rules) pour détecter des séquences d'événements suspects, plutôt que des événements isolés uniquement.</p></div>
+        </div>
+        <div class="traces-section">
+          <h4>Traces pertinentes</h4>
+          <span class="trace-tag">📊 Dashboard Kibana (capture)</span>
+          <span class="trace-tag">⚙️ Règle de détection Wazuh (extrait XML)</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="ac-item">
+      <div class="ac-header" onclick="toggleAC(this)">
+        <span class="ac-code">AC35.02</span>
+        <span class="ac-title">Appliquer une méthodologie de pentest</span>
+        <span class="ac-toggle">+</span>
+      </div>
+      <div class="ac-content">
+        <div class="reflexion-grid">
+          <div class="reflexion-item">
+            <h4>Ce que j'ai fait</h4>
+            <p>Dans R3.Cyber.16, j'ai conduit un pentest sur une VM Metasploitable dans un environnement isolé. J'ai suivi les phases PTES : reconnaissance (Nmap), énumération, exploitation d'une CVE connue, post-exploitation et rédaction du rapport.</p>
+          </div>
+          <div class="reflexion-item">
+            <h4>Pourquoi je l'ai fait</h4>
+            <p>Pour comprendre le cycle d'une attaque de l'intérieur, ce qui est indispensable pour construire des défenses efficaces. "Penser comme l'attaquant" permet de mieux anticiper les vecteurs réels.</p>
+          </div>
+          <div class="reflexion-item">
+            <h4>Comment je l'ai fait</h4>
+            <p>Avec Kali Linux : Nmap pour la reconnaissance, Metasploit pour l'exploitation, Burp Suite pour les composants web. Environnement totalement isolé (réseau NAT sans accès Internet).</p>
+          </div>
+          <div class="reflexion-item">
+            <h4>Mes difficultés</h4>
+            <p>La phase de post-exploitation était floue : une fois l'accès obtenu, je ne savais pas quoi chercher. J'ai réalisé que sans objectif défini (données sensibles, pivoting), le pentest manque de direction.</p>
+          </div>
+          <div class="reflexion-item">
+            <h4>Ce que j'en ai appris</h4>
+            <p>Un pentest sans périmètre et objectifs clairs est inefficace. La valeur du rapport réside dans les recommandations de remédiation, pas dans la liste des vulnérabilités trouvées. La communication avec le client est centrale.</p>
+          </div>
+          <div class="reflexion-item">
+            <h4>Ce que je ferais autrement</h4>
+            <p>Définir des objectifs précis (flags à trouver) avant de commencer. Prendre des notes de toutes les commandes au fur et à mesure pour faciliter la rédaction du rapport plutôt que de reconstituer après coup.</p>
+          </div>
+        </div>
+        <div class="traces-section">
+          <h4>Traces pertinentes</h4>
+          <span class="trace-tag">🗺 Résultat scan Nmap commenté</span>
+          <span class="trace-tag">💥 Extrait rapport exploitation CVE</span>
+          <span class="trace-tag">📄 Extrait rapport pentest (recommandations)</span>
+          <span class="trace-tag">🧪 Schéma environnement de test isolé</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="ac-item">
+      <div class="ac-header" onclick="toggleAC(this)">
+        <span class="ac-code">AC35.03</span>
+        <span class="ac-title">Réagir face à un incident</span>
+        <span class="ac-toggle">+</span>
+      </div>
+      <div class="ac-content">
+        <div class="reflexion-grid">
+          <div class="reflexion-item"><h4>Ce que j'ai fait</h4><p>Simulation de réponse à incident (SAE4.Cyber.01) : découverte d'un ransomware fictif, activation du plan de réponse, confinement réseau (isolation VLAN), investigation forensique basique, communication de crise.</p></div>
+          <div class="reflexion-item"><h4>Pourquoi je l'ai fait</h4><p>S'entraîner à prendre des décisions sous pression, et comprendre qu'une réponse à incident sans procédure préétablie est chaotique et coûteuse en temps.</p></div>
+          <div class="reflexion-item"><h4>Comment je l'ai fait</h4><p>Scénario tabletop fourni par l'enseignant, procédures PRIS écrites en amont, simulation d'isolation VLAN (commandes switch en condition réelle), image disque avec FTK Imager pour la forensique.</p></div>
+          <div class="reflexion-item"><h4>Mes difficultés</h4><p>Arbitrer entre isoler le système compromis (perte de service) et maintenir l'activité. La décision est difficile sans politique claire définissant les seuils de criticité par service.</p></div>
+          <div class="reflexion-item"><h4>Ce que j'en ai appris</h4><p>La réponse à incident ne s'improvise pas. Un plan documenté et testé avant l'incident réduit considérablement le temps de réaction et les erreurs prises sous stress.</p></div>
+          <div class="reflexion-item"><h4>Ce que je ferais autrement</h4><p>Préparer des procédures de confinement VLAN pré-configurées et testées à froid, activables en quelques commandes, pour ne pas perdre de temps à les concevoir pendant l'incident.</p></div>
+        </div>
+        <div class="traces-section">
+          <h4>Traces pertinentes</h4>
+          <span class="trace-tag">📋 Extrait PRIS (procédure de réponse)</span>
+          <span class="trace-tag">🗂 Timeline de l'incident (exercice)</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="ac-item">
+      <div class="ac-header" onclick="toggleAC(this)">
+        <span class="ac-code">AC35.04</span>
+        <span class="ac-title">Administrer des outils de supervision</span>
+        <span class="ac-toggle">+</span>
+      </div>
+      <div class="ac-content">
+        <div class="reflexion-grid">
+          <div class="reflexion-item"><h4>Ce que j'ai fait</h4><p>Administration de Zabbix (SAE2.04) et Wazuh (SAE4.Cyber.01) : maintenance des agents, mise à jour des signatures, gestion des faux positifs, optimisation des performances du serveur de supervision.</p></div>
+          <div class="reflexion-item"><h4>Pourquoi je l'ai fait</h4><p>Un outil de supervision non maintenu perd en efficacité, génère des faux positifs croissants et peut rater des incidents réels. La supervision elle-même doit être supervisée.</p></div>
+          <div class="reflexion-item"><h4>Comment je l'ai fait</h4><p>Optimisation BDD PostgreSQL de Zabbix (housekeeping, partitionnement), archivage des anciens logs Wazuh, mise à jour hebdomadaire des règles de détection, revue mensuelle des faux positifs.</p></div>
+          <div class="reflexion-item"><h4>Mes difficultés</h4><p>La base de données Zabbix grossissait très vite et les requêtes devenaient lentes. Le housekeeping automatique n'était pas correctement configuré depuis le départ.</p></div>
+          <div class="reflexion-item"><h4>Ce que j'en ai appris</h4><p>Les outils de supervision ont eux-mêmes besoin d'être maintenus. La politique de rétention des données (combien de jours, quelle granularité) doit être définie dès le déploiement.</p></div>
+          <div class="reflexion-item"><h4>Ce que je ferais autrement</h4><p>Définir la politique de rétention et le housekeeping dès le déploiement initial, en fonction de la capacité disque disponible, pour éviter une dégradation progressive des performances.</p></div>
+        </div>
+        <div class="traces-section">
+          <h4>Traces pertinentes</h4>
+          <span class="trace-tag">⚙️ Config housekeeping Zabbix</span>
+          <span class="trace-tag">📊 Courbe taille BDD avant/après optimisation</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="ac-item">
+      <div class="ac-header" onclick="toggleAC(this)">
+        <span class="ac-code">AC35.05</span>
+        <span class="ac-title">Mettre en place une stratégie de détection</span>
+        <span class="ac-toggle">+</span>
+      </div>
+      <div class="ac-content">
+        <div class="reflexion-grid">
+          <div class="reflexion-item"><h4>Ce que j'ai fait</h4><p>Conception d'une stratégie de détection basée sur MITRE ATT&amp;CK (SAE4.Cyber.01) : mapping des techniques pertinentes avec ATT&amp;CK Navigator, implémentation de règles Sigma, test de couverture avec Atomic Red Team.</p></div>
+          <div class="reflexion-item"><h4>Pourquoi je l'ai fait</h4><p>Passer d'une détection réactive par signature (un malware connu) à une détection comportementale (une technique d'attaque, indépendante de l'outil utilisé par l'attaquant).</p></div>
+          <div class="reflexion-item"><h4>Comment je l'ai fait</h4><p>MITRE ATT&amp;CK Navigator pour le mapping et la priorisation, règles Sigma converties en requêtes Wazuh, simulations Atomic Red Team pour valider la couverture de détection.</p></div>
+          <div class="reflexion-item"><h4>Mes difficultés</h4><p>MITRE ATT&amp;CK couvre des centaines de techniques. Prioriser celles à couvrir en priorité selon le contexte réel (secteur, exposition, vecteurs d'attaque) demande de l'expérience sectorielle.</p></div>
+          <div class="reflexion-item"><h4>Ce que j'en ai appris</h4><p>Une stratégie de détection efficace est contextuelle : elle doit être alignée sur les menaces réelles de l'organisation, pas sur "tout détecter". La détection comportementale est bien plus durable que la signature.</p></div>
+          <div class="reflexion-item"><h4>Ce que je ferais autrement</h4><p>Commencer par les techniques les plus utilisées dans les incidents récents du secteur (rapports ANSSI/CERT-FR) plutôt que de vouloir couvrir toute la matrice ATT&amp;CK dès le départ.</p></div>
+        </div>
+        <div class="traces-section">
+          <h4>Traces pertinentes</h4>
+          <span class="trace-tag">🗺 ATT&CK Navigator (couverture de détection)</span>
+          <span class="trace-tag">⚙️ Règle Sigma (extrait)</span>
+          <span class="trace-tag">🧪 Résultat test Atomic Red Team</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+</div>
+
+<footer>
+  © 2026 – Portfolio BUT R&amp;T Cyber
+</footer>
+
+</body>
+</html>
